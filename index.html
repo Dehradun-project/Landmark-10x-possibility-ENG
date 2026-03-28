@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landmark — 10x Possibility 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f5f0e8;
+  --white:#fff;
+  --ink:#18140f;
+  --red:#c0321a;
+  --navy:#1a3664;
+  --forest:#1a4d38;
+  --amber:#8a6a0a;
+  --muted:#6b5f50;
+  --rule:#ddd5c2;
+  --warm:#f0ead8;
+  --lr:rgba(192,50,26,.07);
+  --ln:rgba(26,54,100,.07);
+  --lf:rgba(26,77,56,.07);
+  --la:rgba(138,106,10,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{font-size:19px;scroll-behavior:smooth;}
+body{background:var(--paper);color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif;line-height:1.82;}
+
+/* ══ COVER ══ */
+.cover{
+  min-height:100vh;
+  background:linear-gradient(160deg,#ede8d8 0%,#f5f0e8 52%,#e0ecf5 100%);
+  display:flex;flex-direction:column;
+  padding:56px clamp(24px,7vw,100px);
+  border-bottom:3px solid var(--red);
+  position:relative;overflow:hidden;
+}
+.bg-num{
+  position:absolute;bottom:-80px;right:-40px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(200px,36vw,480px);
+  font-weight:700;letter-spacing:-20px;color:rgba(26,54,100,.04);
+  pointer-events:none;user-select:none;line-height:1;
+}
+.c-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:60px;}
+.c-label{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--red);background:rgba(192,50,26,.1);padding:6px 14px;border-radius:2px;}
+.c-ref{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:2px;color:var(--muted);}
+.c-eye{font-family:'IBM Plex Mono',monospace;font-size:.76rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:22px;}
+h1.cvr{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3.8rem,11vw,8rem);
+  font-weight:700;line-height:1.0;letter-spacing:-2px;
+  margin-bottom:28px;
+}
+h1.cvr .red{color:var(--red);font-style:italic;}
+h1.cvr .nv{color:var(--navy);}
+.acc-bar{height:3px;width:160px;background:linear-gradient(90deg,var(--red),var(--navy),var(--forest));margin-bottom:30px;}
+.c-sub{font-size:1.15rem;font-weight:400;color:var(--muted);max-width:580px;line-height:1.82;margin-bottom:58px;}
+.stat-row{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--rule);padding-top:32px;}
+.stat{padding:14px 38px 14px 0;border-right:1px solid var(--rule);margin-right:38px;}
+.stat:last-child{border-right:none;margin-right:0;}
+.stat-n{font-family:'Cormorant Garamond',serif;font-size:2.9rem;font-weight:700;color:var(--navy);display:block;line-height:1;}
+.stat-n.r{color:var(--red);}
+.stat-l{font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px;margin-top:8px;display:block;}
+
+/* ══ LAYOUT ══ */
+.pg{max-width:940px;margin:0 auto;padding:0 clamp(22px,5vw,54px);}
+
+/* ══ SECTION ══ */
+.S{padding:88px 0 52px;}
+.S+.S{border-top:1px solid var(--rule);}
+.s-lbl{display:flex;align-items:center;gap:12px;margin-bottom:16px;}
+.s-lbl::before{content:'';display:block;width:32px;height:2px;background:var(--red);}
+.s-lbl span{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted);}
+
+h2.sh{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3.2rem,8vw,5.8rem);
+  font-weight:700;line-height:1.04;letter-spacing:-1.5px;
+  margin-bottom:20px;
+}
+h2.sh em{color:var(--red);font-style:italic;}
+h2.sh .nv{color:var(--navy);}
+
+.s-lead{font-size:1.12rem;color:var(--muted);max-width:700px;line-height:1.86;margin-bottom:50px;}
+
+.prose p{margin-bottom:20px;font-size:1.02rem;line-height:1.92;color:#26201a;}
+.prose strong{color:var(--ink);font-weight:700;}
+.prose em{font-style:italic;color:var(--navy);}
+
+/* ══ QUOTES ══ */
+.WQ{background:var(--warm);border-left:5px solid var(--amber);padding:30px 38px;margin:32px 0;border-radius:0 8px 8px 0;}
+.WQ-t{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;line-height:1.65;color:var(--ink);margin-bottom:12px;}
+.WQ-a{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:2px;text-transform:uppercase;color:var(--amber);}
+.BQ{background:var(--ln);border-left:5px solid var(--navy);padding:30px 38px;margin:32px 0;border-radius:0 8px 8px 0;}
+.BQ-t{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;line-height:1.65;color:var(--ink);margin-bottom:12px;}
+.BQ-a{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:2px;text-transform:uppercase;color:var(--navy);}
+
+/* ══ POSSIBILITY BOX ══ */
+.PB{background:var(--navy);color:#fff;padding:38px 46px;border-radius:10px;margin:32px 0;}
+.PB-tag{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:14px;display:block;}
+.PB-t{font-family:'Cormorant Garamond',serif;font-size:1.32rem;font-style:italic;line-height:1.68;color:#fff;}
+.PB-t strong{font-style:normal;font-weight:700;color:rgba(255,208,70,.92);}
+
+/* ══ INSIGHT BOX ══ */
+.IB{border-left:4px solid var(--red);padding:18px 26px;background:var(--lr);margin:24px 0;border-radius:0 8px 8px 0;}
+.IB-tag{font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin-bottom:8px;display:block;}
+.IB p{font-size:.98rem;line-height:1.86;}
+.IB strong{font-weight:700;}
+
+/* ══ DATA STRIP ══ */
+.DS{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:28px 0;}
+.DC{background:var(--white);padding:20px 12px;text-align:center;}
+.DC-n{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--navy);display:block;line-height:1;}
+.DC-n.r{color:var(--red);}
+.DC-n.g{color:var(--forest);}
+.DC-l{font-size:.65rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-top:6px;display:block;line-height:1.4;}
+
+/* ══ COMMUNICATION CARDS ══ */
+.CM3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:28px 0;}
+.CC{border-radius:10px;padding:30px 22px;text-align:center;}
+.CC.on{background:var(--ln);border:2px solid rgba(26,54,100,.18);}
+.CC.off{background:var(--lr);border:2px solid rgba(192,50,26,.2);}
+.CC-icon{font-size:2.6rem;margin-bottom:14px;}
+.CC-t{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700;margin-bottom:10px;}
+.CC.on .CC-t{color:var(--navy);}
+.CC.off .CC-t{color:var(--red);}
+.CC-d{font-size:.88rem;line-height:1.68;color:var(--muted);margin-bottom:14px;}
+.CC-badge{font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:2px;text-transform:uppercase;padding:5px 14px;border-radius:20px;display:inline-block;}
+.CC.on .CC-badge{background:rgba(26,54,100,.12);color:var(--navy);}
+.CC.off .CC-badge{background:rgba(192,50,26,.12);color:var(--red);font-weight:600;}
+
+/* ══ TRAFFIC CARDS ══ */
+.TF3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:28px 0;}
+.TV{padding:26px 20px;text-align:center;}
+.TV.c{background:#ecf1fb;}
+.TV.w{background:#fdf6e6;}
+.TV.h{background:#fdf0ec;}
+.TV-lbl{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;display:block;}
+.TV.c .TV-lbl{color:var(--navy);}
+.TV.w .TV-lbl{color:var(--amber);}
+.TV.h .TV-lbl{color:var(--forest);}
+.TV-n{font-family:'Cormorant Garamond',serif;font-size:2.7rem;font-weight:700;display:block;line-height:1;margin-bottom:8px;}
+.TV.c .TV-n{color:var(--navy);}
+.TV.w .TV-n{color:var(--amber);}
+.TV.h .TV-n{color:var(--forest);}
+.TV-d{font-size:.86rem;color:var(--muted);line-height:1.58;margin-bottom:12px;}
+.TV-pill{font-size:.78rem;font-weight:600;padding:4px 12px;border-radius:4px;display:inline-block;}
+.TV.c .TV-pill{background:rgba(26,54,100,.12);color:var(--navy);}
+.TV.w .TV-pill{background:rgba(138,106,10,.12);color:var(--amber);}
+.TV.h .TV-pill{background:rgba(26,77,56,.12);color:var(--forest);}
+
+/* ══ PROGRAM BARS ══ */
+.PG{border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:22px 0;}
+.PG-hd{padding:20px 28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.PG-hd.nv{background:var(--navy);}
+.PG-hd.dp{background:#2d1f60;}
+.PG-hd h3{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:#fff;}
+.PG-hd span{font-family:'IBM Plex Mono',monospace;font-size:.67rem;color:rgba(255,255,255,.5);}
+.PG-bar{display:flex;height:72px;}
+.PG-t{background:var(--forest);display:flex;align-items:center;justify-content:center;color:#fff;font-size:.84rem;font-weight:600;padding:4px 8px;text-align:center;}
+.PG-r{background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font-size:.84rem;font-weight:600;padding:4px 8px;text-align:center;}
+.PG-leg{display:flex;gap:22px;padding:14px 28px;background:var(--warm);flex-wrap:wrap;}
+.PL{display:flex;align-items:center;gap:8px;font-size:.87rem;}
+.PL-dot{width:13px;height:13px;border-radius:2px;flex-shrink:0;}
+.PG-note{padding:16px 28px;font-size:.93rem;line-height:1.82;color:#26201a;border-top:1px solid var(--rule);}
+.PG-note strong{color:var(--red);font-weight:700;}
+.PG-note em{color:var(--navy);font-style:italic;}
+
+/* ══ ISSUE → SOLUTION MAP ══ */
+.IS-list{display:flex;flex-direction:column;gap:10px;margin:28px 0;}
+.IS-row{display:grid;grid-template-columns:1fr 30px 1fr;}
+.IS-l{background:var(--lr);border:1px solid rgba(192,50,26,.14);border-radius:8px 0 0 8px;padding:20px 22px;}
+.IS-arr{background:var(--ink);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:1rem;}
+.IS-r{background:var(--lf);border:1px solid rgba(26,77,56,.14);border-radius:0 8px 8px 0;padding:20px 22px;}
+.IS-tag{font-family:'IBM Plex Mono',monospace;font-size:.62rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:7px;display:block;}
+.IS-l .IS-tag{color:var(--red);}
+.IS-r .IS-tag{color:var(--forest);}
+.IS-txt{font-size:.95rem;line-height:1.76;color:#26201a;}
+.IS-txt strong{font-weight:700;}
+
+/* ══ AI POSSIBILITIES ══ */
+.ai-poss{background:var(--white);border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:28px 0;}
+.ai-poss-hd{background:var(--navy);padding:22px 30px;}
+.ai-poss-hd h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:#fff;margin-bottom:6px;}
+.ai-poss-hd p{font-size:.86rem;color:rgba(255,255,255,.5);font-family:'IBM Plex Mono',monospace;letter-spacing:1px;}
+.ai-poss-body{padding:30px;}
+.ai-cat{margin-bottom:32px;}
+.ai-cat:last-child{margin-bottom:0;}
+.ai-cat-tag{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--navy);background:var(--ln);padding:5px 14px;border-radius:2px;display:inline-block;margin-bottom:16px;}
+.ai-points{display:flex;flex-direction:column;gap:10px;}
+.ai-pt{padding:14px 18px;background:var(--paper);border-radius:6px;border-left:3px solid var(--navy);display:flex;gap:14px;align-items:flex-start;}
+.ai-pt-num{font-family:'IBM Plex Mono',monospace;font-size:.66rem;color:var(--navy);font-weight:600;flex-shrink:0;margin-top:3px;min-width:24px;}
+.ai-pt-text{font-size:.96rem;line-height:1.76;color:#26201a;}
+.ai-pt-text strong{font-weight:700;color:var(--ink);}
+
+/* ══ VALUE LADDER ══ */
+.VL{border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:28px 0;}
+.VL-row{display:grid;grid-template-columns:142px 1fr 120px;border-bottom:1px solid var(--rule);}
+.VL-row:last-child{border-bottom:none;}
+.VL-row.hd{background:var(--navy);}
+.VL-row.core{background:var(--ln);}
+.VL-p{padding:18px 20px;display:flex;align-items:center;background:var(--warm);}
+.VL-row.hd .VL-p,.VL-row.core .VL-p{background:transparent;}
+.VL-n{padding:18px 20px;display:flex;align-items:center;font-size:.96rem;line-height:1.62;background:var(--white);}
+.VL-row.hd .VL-n{background:transparent;color:rgba(255,255,255,.38);font-family:'IBM Plex Mono',monospace;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;}
+.VL-row.core .VL-n{background:transparent;}
+.VL-t{padding:18px 12px;display:flex;align-items:center;justify-content:center;background:var(--warm);}
+.VL-row.hd .VL-t,.VL-row.core .VL-t{background:transparent;}
+.VL-row.hd .VL-t span{color:rgba(255,255,255,.38);font-family:'IBM Plex Mono',monospace;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;}
+.pm{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:700;color:var(--navy);display:block;line-height:1;}
+.ps{font-size:.72rem;color:var(--muted);display:block;margin-top:3px;}
+.VL-row.hd .pm{color:rgba(255,255,255,.38);font-family:'IBM Plex Mono',monospace;font-size:.65rem;letter-spacing:2px;font-weight:400;}
+.bdg{font-family:'IBM Plex Mono',monospace;font-size:.62rem;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:3px;font-weight:600;text-align:center;}
+.bdg.cold{background:rgba(26,54,100,.12);color:var(--navy);}
+.bdg.warm{background:rgba(138,106,10,.12);color:var(--amber);}
+.bdg.hot{background:rgba(26,77,56,.12);color:var(--forest);}
+.bdg.alum{background:rgba(138,106,10,.12);color:var(--amber);}
+
+/* ══ FUNNEL ══ */
+.FN-step{display:flex;align-items:stretch;margin-bottom:0;}
+.FN-left{width:54px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;}
+.FN-line{flex:1;width:2px;background:var(--rule);}
+.FN-dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--navy);background:var(--paper);flex-shrink:0;margin:4px 0;}
+.FN-body{flex:1;padding:0 0 30px 24px;}
+.FN-tag{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:2px;text-transform:uppercase;color:var(--navy);margin-bottom:6px;display:block;}
+.FN-title{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;margin-bottom:8px;}
+.FN-desc{font-size:.97rem;line-height:1.84;color:#26201a;}
+.FN-desc strong{font-weight:700;color:var(--ink);}
+.tp{display:inline-block;background:var(--ln);color:var(--navy);padding:2px 8px;border-radius:3px;font-family:'IBM Plex Mono',monospace;font-size:.66rem;font-weight:600;margin-left:4px;}
+
+/* ══ LANGUAGE ══ */
+.L2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0;}
+.LC{border-radius:10px;padding:26px;}
+.LC.real{background:var(--lf);border:1px solid rgba(26,77,56,.18);}
+.LC.claim{background:var(--lr);border:1px solid rgba(192,50,26,.18);}
+.LC-tag{font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;display:block;}
+.LC.real .LC-tag{color:var(--forest);}
+.LC.claim .LC-tag{color:var(--red);}
+.LC h3{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:700;margin-bottom:12px;}
+.LI{font-size:.9rem;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.06);display:flex;gap:8px;}
+.LI:last-child{border-bottom:none;}
+.LI-g{color:var(--forest);font-weight:900;flex-shrink:0;}
+.LI-r{color:var(--red);font-weight:900;flex-shrink:0;}
+
+/* ══ LEADER BEFORE / AFTER ══ */
+.LBA{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:28px 0;}
+.LBA-col{padding:24px;}
+.LBA-b{background:var(--lr);}
+.LBA-a{background:var(--lf);}
+.LBA-tag{font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;display:block;}
+.LBA-b .LBA-tag{color:var(--red);}
+.LBA-a .LBA-tag{color:var(--forest);}
+.LBA-item{font-size:.91rem;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.06);display:flex;gap:8px;}
+.LBA-item:last-child{border-bottom:none;}
+.xr{color:var(--red);font-weight:900;flex-shrink:0;}
+.xg{color:var(--forest);font-weight:900;flex-shrink:0;}
+
+/* ══ COMPANY CARDS ══ */
+.CO2{display:flex;flex-direction:column;gap:24px;margin:28px 0;}
+.CO{background:var(--white);border:1px solid var(--rule);border-radius:12px;overflow:hidden;}
+.CO-hd{background:var(--navy);padding:26px 32px;}
+.CO-hd h3{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;color:#fff;margin-bottom:8px;}
+.CO-hd-meta{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;}
+.CO-role{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);}
+.CO-price{font-family:'Cormorant Garamond',serif;font-size:1.18rem;font-weight:700;color:rgba(255,208,70,.92);}
+.CO-body{padding:28px 32px;}
+.CO-desc{font-size:.98rem;line-height:1.88;color:#26201a;margin-bottom:18px;}
+.CO-desc strong{font-weight:700;color:var(--ink);}
+.CO-del-tag{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:2px;text-transform:uppercase;color:var(--navy);margin-bottom:12px;display:block;}
+.CO-del-list{display:flex;flex-direction:column;gap:7px;margin-bottom:18px;}
+.CO-del-item{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;line-height:1.72;color:#26201a;}
+.CO-del-dot{color:var(--navy);font-weight:900;flex-shrink:0;margin-top:1px;}
+.CO-track{padding:14px 18px;border-left:3px solid var(--amber);background:var(--la);font-size:.9rem;line-height:1.78;}
+.CO-track-tag{font-family:'IBM Plex Mono',monospace;font-size:.62rem;letter-spacing:2px;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:5px;}
+
+/* ══ YEAR MAP ══ */
+.YM{display:flex;flex-direction:column;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:28px 0;}
+.YR{display:flex;}
+.YR-num{min-width:90px;display:flex;align-items:center;justify-content:center;padding:20px 8px;flex-shrink:0;}
+.YR-txt{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:#fff;line-height:1.2;text-align:center;}
+.Y1 .YR-num{background:#1a3664;}
+.Y2 .YR-num{background:#22508c;}
+.Y3 .YR-num{background:#1a4d38;}
+.Y4 .YR-num{background:#1e6847;}
+.Y5 .YR-num{background:#341c62;}
+.YR-body{flex:1;background:var(--white);padding:20px 24px;}
+.YR-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:12px;}
+.YR-title{font-family:'Cormorant Garamond',serif;font-size:1.12rem;font-weight:700;}
+.YR-rev{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--forest);text-align:right;}
+.YR-sub{font-family:'IBM Plex Mono',monospace;font-size:.62rem;color:var(--muted);display:block;margin-top:3px;text-align:right;}
+.YR-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px;}
+.YR-tag{font-size:.78rem;background:var(--ln);color:var(--navy);padding:2px 9px;border-radius:3px;}
+.YR-open{font-size:.9rem;color:var(--muted);line-height:1.74;}
+
+/* ══ CLOSING ══ */
+.closing{background:linear-gradient(150deg,#ede7d7,#dceaf7);padding:80px clamp(22px,7vw,102px);text-align:center;border-top:2px solid var(--navy);}
+.cl-tag{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--navy);margin-bottom:22px;display:block;}
+h2.cl-h{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,7vw,4.4rem);font-weight:700;line-height:1.1;margin-bottom:24px;max-width:700px;margin-left:auto;margin-right:auto;letter-spacing:-1px;}
+h2.cl-h em{color:var(--amber);font-style:italic;}
+.cl-p{font-size:1.06rem;color:var(--muted);max-width:540px;margin:0 auto 24px;line-height:1.82;}
+.cl-w{font-family:'Cormorant Garamond',serif;font-size:1.18rem;font-style:italic;color:var(--navy);margin:0 auto 34px;max-width:520px;}
+.sources{font-family:'IBM Plex Mono',monospace;font-size:.58rem;color:#7a6e60;max-width:800px;margin:0 auto;line-height:2;border-top:1px solid var(--rule);padding-top:24px;text-align:left;}
+
+/* ══ AUTHOR INTRO ══ */
+.author-intro{background:var(--navy);padding:64px clamp(24px,7vw,100px);}
+.ai-inner{max-width:940px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;}
+.ai-tag{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:18px;display:block;}
+.ai-name{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:700;color:#fff;line-height:1.08;margin-bottom:14px;letter-spacing:-1px;}
+.ai-name em{color:rgba(255,208,70,.9);font-style:italic;}
+.ai-role{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:28px;display:block;}
+.ai-body{font-size:1rem;line-height:1.84;color:rgba(255,255,255,.82);}
+.ai-body strong{color:#fff;font-weight:700;}
+.ai-divider{width:40px;height:2px;background:rgba(255,208,70,.6);margin:22px 0;}
+.ai-right{border-left:1px solid rgba(255,255,255,.12);padding-left:52px;}
+.ai-quote{font-family:'Cormorant Garamond',serif;font-size:1.22rem;font-style:italic;line-height:1.68;color:rgba(255,255,255,.88);margin-bottom:14px;}
+.ai-quote-attr{font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,208,70,.7);}
+@media(max-width:680px){
+  .ai-inner{grid-template-columns:1fr;}
+  .ai-right{border-left:none;padding-left:0;border-top:1px solid rgba(255,255,255,.12);padding-top:32px;}
+}
+
+footer{padding:24px 0;border-top:1px solid var(--rule);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+footer span{font-family:'IBM Plex Mono',monospace;font-size:.62rem;color:var(--muted);letter-spacing:1px;}
+
+@media(max-width:680px){
+  html{font-size:17px;}
+  .CM3,.TF3,.LBA,.L2{grid-template-columns:1fr;}
+  .IS-row{grid-template-columns:1fr;gap:4px;}
+  .IS-arr{height:26px;border-radius:0;}
+  .stat-row{flex-direction:column;gap:10px;}
+  .stat{border-right:none;margin-right:0;border-bottom:1px solid var(--rule);padding-bottom:12px;}
+  .stat:last-child{border-bottom:none;}
+  footer{flex-direction:column;}
+  .VL-row{grid-template-columns:90px 1fr 80px;}
+  .YR-top{flex-direction:column;}
+  .CO-hd-meta{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ COVER ══════════ -->
+<div class="cover">
+  <div class="c-head">
+    <span class="c-label">Landmark Worldwide · Possibility Document · 2026</span>
+    <span class="c-ref">A Participant's Perspective · All Data Research-Verified</span>
+  </div>
+  <div class="bg-num">10x</div>
+  <div class="c-eye">Werner Erhard + Russell Brunson Framework — Every Issue. Every Solution. Clearly.</div>
+  <h1 class="cvr">Landmark's<br>Entire System<br><span class="red">Can Be</span><br><span class="nv">10x.</span></h1>
+  <div class="acc-bar"></div>
+  <p class="c-sub">3 million+ graduates. 193,000 annual participants. The 10x that has always been possible has not yet happened. A specific set of structural absences exists — each one addressable, each one solvable, each one with a clear path forward. This document names them, solves them, and declares the future.</p>
+  <div class="stat-row">
+    <div class="stat"><span class="stat-n">3M+</span><span class="stat-l">Worldwide graduates</span></div>
+    <div class="stat"><span class="stat-n r">&lt;1%</span><span class="stat-l">Alumni actively engaged</span></div>
+    <div class="stat"><span class="stat-n">193K</span><span class="stat-l">Annual participants (verified)</span></div>
+    <div class="stat"><span class="stat-n">$48B</span><span class="stat-l">Industry size 2024</span></div>
+    <div class="stat"><span class="stat-n">10x</span><span class="stat-l">5-year declared possibility</span></div>
+  </div>
+</div>
+
+<!-- ══════════ AUTHOR INTRO ══════════ -->
+<div class="author-intro">
+  <div class="ai-inner">
+    <div class="ai-left">
+      <span class="ai-tag">About the Author · Context</span>
+      <div class="ai-name">Umang<br><em>Arora</em></div>
+      <span class="ai-role">Marketing Strategist · Funnel Builder · 12+ Years Landmark Graduate</span>
+      <div class="ai-divider"></div>
+      <p class="ai-body">Umang Arora completed <strong>The Landmark Forum in 2013</strong>. What followed was over a decade of deep contribution — more than <strong>200 full days assisting</strong> across programs, TMLP for the third time, and Team 2 completed twice in continuation.</p>
+      <p class="ai-body" style="margin-top:14px;">He designed and successfully delivered <strong>Habit Ways</strong> — a 12-session, 4-month habit transformation program — five times. Every cohort of 30–50 participants completed the program with a <strong>95% completion rate</strong>. Zero registration conversations were ever held inside the program. Within a year of announcing each cohort, <strong>30–40 participants enrolled — with no marketing</strong>. Delivery alone was the context. The work spoke entirely for itself.</p>
+      <p class="ai-body" style="margin-top:14px;">He personally brought <strong>over 1,500 people</strong> into Landmark programs through his life and his community. No formal system ever existed to sustain those connections afterward — and that precise gap is what this document addresses.</p>
+      <p class="ai-body" style="margin-top:14px;">By profession: marketing strategy and funnel architecture. Applied across three businesses he runs: <strong>Property Passport</strong> (real estate, Gurgaon), <strong>PURVATVA</strong> (land development, Dehradun), and <strong>Sukham</strong> (cancer wellness). He rejoined Team 2 in 2025 — by his own choice.</p>
+    </div>
+    <div class="ai-right">
+      <p class="ai-quote">"My program filled with 30–40 people every time — without a single piece of marketing. Because when the delivery is pure, people come. That is exactly the principle at the center of this document: when you remove the sales conversation from inside the product, the product sells itself. Landmark's technology is world-class. The structure around it simply needs to match."</p>
+      <span class="ai-quote-attr">— Umang Arora · Marketing Strategist · Funnel Builder · Landmark Contributor Since 2013</span>
+      <div class="ai-divider" style="margin-top:28px;"></div>
+      <p class="ai-body" style="font-size:.9rem;">This document applies the Russell Brunson framework — the same thinking Umang uses across his businesses — to the structural gaps he has observed and lived through across 12 years of active Landmark contribution. Written with complete respect, complete care, and a genuine commitment to what Landmark can still become.</p>
+    </div>
+  </div>
+</div>
+
+<div class="pg">
+
+<!-- ══════════ S1 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 01 · The Context Shift</span></div>
+  <h2 class="sh">The Context<br>Landmark Was<br>Designed For —<br><em>No Longer Exists</em></h2>
+  <p class="s-lead">Werner Erhard's most powerful distinction: <em>Context is decisive.</em> When the context shifts, the same approach automatically becomes less effective — not because of failure, but because the world changed. Acknowledging this shift is the very beginning of creating a new possibility.</p>
+
+  <div class="TF3">
+    <div class="TV c">
+      <span class="TV-lbl">Cold Traffic</span>
+      <span class="TV-n">6.2 Billion</span>
+      <p class="TV-d">Every person on Earth aged 12 and above — Landmark's true addressable universe. Completely unaddressed through any digital channel.</p>
+      <span class="TV-pill">Landmark's Approach: Zero</span>
+    </div>
+    <div class="TV w">
+      <span class="TV-lbl">Warm Traffic</span>
+      <span class="TV-n">~</span>
+      <p class="TV-d">They've heard of it, they're curious — warmed through content. Tony Robbins' Netflix documentary and Brendon Burchard's YouTube do exactly this.</p>
+      <span class="TV-pill">Landmark's Approach: Minimal</span>
+    </div>
+    <div class="TV h">
+      <span class="TV-lbl">Hot Traffic</span>
+      <span class="TV-n">●</span>
+      <p class="TV-d">Already believes — comes exclusively from personal networks. This pond is slowly exhausting itself year by year.</p>
+      <span class="TV-pill">Landmark's Approach: 100%</span>
+    </div>
+  </div>
+
+  <div class="BQ">
+    <p class="BQ-t">"You can't just fish in your existing pond — you'll run out of fish. When you learn to convert cold traffic, it opens your doors to the entire world. Without it, you are slowly fishing out the same pond — until it's empty."</p>
+    <span class="BQ-a">— Russell Brunson, Traffic Secrets</span>
+  </div>
+
+  <div class="DS">
+    <div class="DC"><span class="DC-n">3M+</span><span class="DC-l">Total graduates</span></div>
+    <div class="DC"><span class="DC-n r">&lt;1%</span><span class="DC-l">Active alumni</span></div>
+    <div class="DC"><span class="DC-n">193K</span><span class="DC-l">Annual participants</span></div>
+    <div class="DC"><span class="DC-n r">0</span><span class="DC-l">Cold digital content</span></div>
+    <div class="DC"><span class="DC-n r">0</span><span class="DC-l">Recurring revenue</span></div>
+    <div class="DC"><span class="DC-n g">$48B</span><span class="DC-l">Industry — growing fast</span></div>
+  </div>
+</div>
+
+<!-- ══════════ S2 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 02 · The Missing Dimension</span></div>
+  <h2 class="sh">From Shivaji<br>to Steve Jobs —<br><em>They All Had<br>One Secret</em></h2>
+  <p class="s-lead">Chhatrapati Shivaji Maharaj's Swarajya did not scale because of one powerful leader's individual effort alone. It scaled when the Maratha community began speaking to each other, inspiring each other, and growing organically. That is many-to-many. And that is precisely what Landmark is almost entirely missing.</p>
+
+  <div class="CM3">
+    <div class="CC on">
+      <div class="CC-icon">🤝</div>
+      <div class="CC-t">One-to-One</div>
+      <p class="CC-d">Personal registration conversation. Deep trust. High conversion rate. Landmark's strongest asset — extraordinary at this level.</p>
+      <span class="CC-badge">✓ Strong — Core Asset</span>
+    </div>
+    <div class="CC on">
+      <div class="CC-icon">🎙️</div>
+      <div class="CC-t">One-to-Many</div>
+      <p class="CC-d">A Forum Leader transforms 250 people in one room. Extraordinary human energy. Landmark's primary delivery model — world-class.</p>
+      <span class="CC-badge">✓ Present — Core Model</span>
+    </div>
+    <div class="CC off">
+      <div class="CC-icon">🌐</div>
+      <div class="CC-t">Many-to-Many</div>
+      <p class="CC-d">The community speaks to itself. Stories spread organically. Growth becomes self-sustaining — no single leader's energy required.</p>
+      <span class="CC-badge">⚠ Almost Entirely Absent</span>
+    </div>
+  </div>
+
+  <div class="WQ">
+    <p class="WQ-t">"Swarajya is not built when one king fights alone. It is built when the community begins to inspire one another — and then no power in the world can stop it."</p>
+    <span class="WQ-a">— The philosophy behind Chhatrapati Shivaji Maharaj's model — applied through Werner Erhard's framework</span>
+  </div>
+
+  <div class="prose">
+    <p><strong>3 million+ graduates. Their stories — locked in closed rooms.</strong> There is no searchable alumni community. There is no peer-to-peer platform. There is no space where one transformed person's story naturally reaches the next thousand people. Alcoholics Anonymous has 2 million members with zero advertising. CrossFit built 15,000 gyms through pure community. Both proved the same thing: <em>when a community begins speaking to itself, growth becomes structural — not effort-based.</em></p>
+  </div>
+
+  <div class="BQ">
+    <p class="BQ-t">"One-to-many is what brands do. Many-to-many is what movements do. Movements don't need a marketing budget — they need a platform where the community speaks to itself. Build that — and you cannot stop the growth."</p>
+    <span class="BQ-a">— Russell Brunson, Expert Secrets</span>
+  </div>
+</div>
+
+<!-- ══════════ S3 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 03 · Program Time Economics</span></div>
+  <h2 class="sh">The Time Programs<br>Spend on<br><em>Registration<br>Conversations</em></h2>
+  <p class="s-lead">Werner designed programs purely for transformation. Today, a significant portion of program time serves a different purpose — one that fundamentally affects the quality of the participant experience. This is a structural issue, not anyone's personal failing.</p>
+
+  <div class="PG">
+    <div class="PG-hd nv">
+      <h3>The Forum / Advanced Course — 3 Days</h3>
+      <span>9:00 AM to approximately 10:00 PM · 4 breaks · 75–250 participants per session</span>
+    </div>
+    <div class="PG-bar">
+      <div class="PG-t" style="flex:75;">Transformation Content (~75%) — approximately 29 hours</div>
+      <div class="PG-r" style="flex:25;">Registration Conversations (~25%) — approximately 10 hours</div>
+    </div>
+    <div class="PG-leg">
+      <div class="PL"><div class="PL-dot" style="background:var(--forest);"></div>Transformation — for participants</div>
+      <div class="PL"><div class="PL-dot" style="background:var(--red);"></div>Registration conversations, Advanced Course upsells, guest invitations — for the organization</div>
+    </div>
+    <div class="PG-note">
+      <strong>Approximately 10 hours per Forum</strong> are spent on registration conversations, Advanced Course upsells, testimonial videos, and mandatory guest invitation sessions. Independently documented India participant reviews confirm: <em>"Heavy marketing during 50% of Day 1."</em> The recurring participant experience: "I came to transform — why am I being asked to register others?"
+    </div>
+  </div>
+
+  <div class="PG" style="margin-top:14px;">
+    <div class="PG-hd dp">
+      <h3>SELP / ILP / TMLP — Weekly Programs (3 months to 2 years)</h3>
+      <span>3 hours/week classroom + approximately 7 hours/week assignments = approximately 10 hours/week total commitment</span>
+    </div>
+    <div class="PG-bar">
+      <div class="PG-t" style="flex:40;">Leadership and Transformation Work (~40%)</div>
+      <div class="PG-r" style="flex:60;">Registration Conversations and Related Assignments (~60%)</div>
+    </div>
+    <div class="PG-leg">
+      <div class="PL"><div class="PL-dot" style="background:var(--forest);"></div>Leadership and transformation work</div>
+      <div class="PL"><div class="PL-dot" style="background:var(--red);"></div>Registration conversations, practice sessions, follow-ups, invitations — some direct, some implicit</div>
+    </div>
+    <div class="PG-note">
+      <strong>Over a 3-month program: approximately 50–60 hours are registration-related.</strong> Estimated <strong>30–40% of participants</strong> regularly experience an ongoing inner conflict: <em>"Did I come here to develop as a leader — or to bring registrations for Landmark?"</em> This tension, left unresolved, causes many participants to disengage from programs over time.
+    </div>
+  </div>
+
+  <div class="PB">
+    <span class="PB-tag">What Becomes Possible — When Programs Are Pure</span>
+    <p class="PB-t">"When the registration conversation is permanently separated from the program — <strong>the leader's full energy goes to transformation. The participant's full attention goes to transformation. The room's context becomes pure.</strong> Transformation deepens. Sharing becomes authentic. <strong>Registrations increase — because people actually receive what they came for.</strong>"</p>
+  </div>
+
+  <div class="WQ">
+    <p class="WQ-t">"Never put your sales process inside your product. Your product is your product. Your sales process is your funnel. When you mix them — both suffer. Separate them — and both become extraordinary."</p>
+    <span class="WQ-a">— Russell Brunson, Expert Secrets</span>
+  </div>
+</div>
+
+<!-- ══════════ S4 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 04 · Every Issue — Every Solution</span></div>
+  <h2 class="sh">Every Issue.<br><em>Every Solution.</em><br>Clearly.</h2>
+  <p class="s-lead">Werner Erhard: <em>"Name it completely — and it begins to lose its power over you."</em> These are not problems. These are absences — each one with a possibility waiting to be declared.</p>
+
+  <div class="IS-list">
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Programs carry approximately 25% registration conversation burden</strong> — approximately 10 hours per Forum, approximately 60% of weekly program assignments. Ongoing participant inner conflict throughout long programs.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>Programs become 100% transformation.</strong> An automated funnel handles all registrations. Participant conflict disappears permanently. Transformation deepens. Sharing becomes organic and authentic. Registrations grow naturally.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Introduction Evening: 1 leader, 1 room, 30–50 people maximum.</strong> Scale is entirely limited by one person's energy. 1 leader can reach approximately 1,200 people per year at most.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>Automated VSL (45 min) + Live Leader Q&amp;A (30 min).</strong> 1 leader equals 10,000+ simultaneous Introduction Events globally. 24 hours a day, 7 days a week. Any language. A path to 1 million new participants per year.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Human-dependent payment processing</strong> creates natural process gaps where value leakage is structurally possible. Integrity is episodically challenged — not because of bad intent, but by design.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>Value leakage becomes structurally impossible — by design.</strong> Automated: payment → receipt → CRM → introducer credit — all in the same second. Zero human involvement in any money flow. Real-time leadership dashboard at all times.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Introducer data has existed in every registration for decades</strong> — but it has never been centralized or made actionable. The organization's top introducers are unknown to the organization itself.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>That data activates into a living network.</strong> Top introducers are automatically identified and recognized. Dormant alumni are automatically surfaced. The introducer network becomes a living, rewarded, and permanently actionable organizational asset.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>3 million+ graduates — less than 1% actively engaged.</strong> No alumni community exists. Belonging is conditional on the next enrollment. If one leader leaves, all connected alumni drift away simultaneously.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>A many-to-many alumni community platform.</strong> Permanent belonging — not conditional on enrollment. Alumni connected to the organization, not just to one leader. Even 5% active equals 175,000 people generating organic registrations every single day.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Cold traffic acquisition: zero.</strong> 100% of growth comes from personal networks only. Those networks exhaust over time. Leader burnout is inevitable. The growth ceiling equals the size of one's personal network.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>An automated digital funnel.</strong> 6.2 billion people aged 12 and above become reachable. A cold prospect discovers Landmark through content, warms up naturally, and registers — without any personal invitation from anyone. The growth ceiling becomes unlimited.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Only approximately 8–10 languages have committed, full-program delivery.</strong> India's website is English only. Leaders manually mix in Hindi at their own discretion — there is no systematic Hindi program. 1.4 billion Hindi speakers are unreachable in their own language.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>AI voice and video translation.</strong> The same Forum Leader, the same energy — in Hindi, Spanish, Arabic, and Mandarin simultaneously. Werner's "world that works for everyone" becomes literally and technically achievable. No new leaders required.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Technology is fragmented.</strong> The website, participant dashboard, Zoom links, and app are all separate. An app login authentication error has been publicly documented. Zoom links regularly land in spam folders.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>A single unified platform.</strong> Log in once — everything is accessible. Payment → welcome → pre-program content → community: one seamless automated flow. No missed links. No spam. For every participant, every leader, every staff member.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Leader financial sustainability: zero.</strong> The model is entirely volunteer-based in 2026. 20–30 hours per week → $0 financial return. The pipeline to Forum Leader takes 7–15 years. Less than 1% of contributors reach Forum Leader level.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>A paid delivery model.</strong> Contributor retention rises to 15–25%. The same pool produces 5 times more active leaders. The pipeline to Forum Leader compresses from 7–15 years to 2–3 years via a structured Academy and AI coaching. More leaders means more delivery and more transformation.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>Zero recurring revenue buffer.</strong> COVID caused an immediate revenue cliff. A subsidiary filed Chapter 7 bankruptcy on July 31, 2024 (Texas Southern Court, Case #24-20211). 100% single-channel dependency proved catastrophically fragile.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>Five simultaneous revenue streams.</strong> Alumni membership, digital products, corporate B2B, cold funnel, and core programs — all running concurrently. Any disruption is absorbed. The model becomes permanently COVID-proof and financially resilient.</p></div>
+    </div>
+
+    <div class="IS-row">
+      <div class="IS-l"><span class="IS-tag">Structural Gap</span><p class="IS-txt"><strong>No value ladder exists.</strong> A cold prospect faces a direct jump to the Forum at ₹50,000–₹90,000 ($700–$1,200). This zero-to-high-ticket gap creates a massive cold conversion barrier with no warm entry ramp.</p></div>
+      <div class="IS-arr">→</div>
+      <div class="IS-r"><span class="IS-tag">What Opens Up</span><p class="IS-txt"><strong>Free → ₹3,500 ($42) → ₹15,000 ($180) → Forum → Alumni Membership.</strong> A cold person warms gradually through a structured ascension path. Tony Robbins' proven value ladder model — applied to Landmark's extraordinary intellectual property.</p></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════ S5 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 05 · The Value Ladder</span></div>
+  <h2 class="sh">Landmark's<br><em>Value Ladder</em> —<br>What Is Now<br>Possible</h2>
+  <p class="s-lead">Tony Robbins' empire runs on a continuous value ladder — from a $20 book to an $85,000 Platinum Partnership. Landmark has equally powerful — arguably more powerful — intellectual property. The ladder alone was missing. Now it is possible.</p>
+
+  <div class="VL">
+    <div class="VL-row hd">
+      <div class="VL-p"><span class="pm">Price</span></div>
+      <div class="VL-n">Product</div>
+      <div class="VL-t"><span>Traffic</span></div>
+    </div>
+    <div class="VL-row">
+      <div class="VL-p"><span class="pm">Free</span><span class="ps">₹0 / $0</span></div>
+      <div class="VL-n">Life Assessment Quiz (7 Werner-based areas of life) + Free Guide: "5 Distinctions That Change Everything." The cold audience's first point of contact — zero cost, maximum impact.</div>
+      <div class="VL-t"><span class="bdg cold">COLD</span></div>
+    </div>
+    <div class="VL-row">
+      <div class="VL-p"><span class="pm">₹3,500</span><span class="ps">~$42</span></div>
+      <div class="VL-n">Digital Course: "Introduction to Ontological Thinking" — Werner's core distinctions, self-paced, delivered online. The bridge from cold to warm — no travel required.</div>
+      <div class="VL-t"><span class="bdg warm">COLD → WARM</span></div>
+    </div>
+    <div class="VL-row">
+      <div class="VL-p"><span class="pm">₹15,000</span><span class="ps">~$180</span></div>
+      <div class="VL-n">Online Workshop: "Complete Your Past" — A first deep transformation experience, fully online. Prepares and warms the audience for the Forum without requiring in-person attendance.</div>
+      <div class="VL-t"><span class="bdg warm">WARM</span></div>
+    </div>
+    <div class="VL-row core">
+      <div class="VL-p"><span class="pm">₹50–90K</span><span class="ps">$700–$1,200</span></div>
+      <div class="VL-n"><strong>The Landmark Forum — The core product. Completely unchanged. Now reached by a warm, prepared audience. Cold conversion rates increase dramatically.</strong></div>
+      <div class="VL-t"><span class="bdg hot">HOT</span></div>
+    </div>
+    <div class="VL-row">
+      <div class="VL-p"><span class="pm">₹5,000/mo</span><span class="ps">~$60/month</span></div>
+      <div class="VL-n">Alumni Premium Membership — Monthly sessions with Forum Leaders, peer accountability pods, exclusive content, program discounts. Landmark's first-ever recurring revenue stream.</div>
+      <div class="VL-t"><span class="bdg alum">ALUMNI</span></div>
+    </div>
+    <div class="VL-row">
+      <div class="VL-p"><span class="pm">₹65K+</span><span class="ps">$900+</span></div>
+      <div class="VL-n">Advanced Course, SELP, ILP, TMLP — All existing programs, completely unchanged. Now positioned as part of a clear, structured ascension path with logical progression.</div>
+      <div class="VL-t"><span class="bdg hot">HOT</span></div>
+    </div>
+  </div>
+
+  <div class="IB">
+    <span class="IB-tag">Tony Robbins — Verified Real-World Reference</span>
+    <p>Tony's value ladder: <strong>$20 book → $238 program → $500 UPW → $85,000 Platinum.</strong> "Unleash the Power Within" alone generates <strong>$9M+ per year.</strong> Most people enter through free content and low-cost entry products. <strong>Landmark Forum delivers arguably higher ROI for participants than UPW — but without a value ladder, cold audiences had no path to reach it. The value ladder creates that path.</strong></p>
+  </div>
+</div>
+
+<!-- ══════════ S6 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 06 · The Automated Funnel</span></div>
+  <h2 class="sh">1 Million Per Year —<br><em>How It Is<br>Specifically Possible</em></h2>
+  <p class="s-lead">Currently: 1 leader, 1 room, 30–50 people. After: 1 leader's 30-minute Q&amp;A session equals 10,000 simultaneous Introduction Events worldwide. This is a structural shift — not a tactic.</p>
+
+  <div class="FN-step">
+    <div class="FN-left"><div class="FN-dot"></div><div class="FN-line"></div></div>
+    <div class="FN-body">
+      <span class="FN-tag">Step 01 — Cold Discovery</span>
+      <div class="FN-title">30–60 Second Viral Content</div>
+      <p class="FN-desc">Short clips on Instagram Reels, YouTube Shorts, and Facebook — Forum transformation moments in real time. Hook: <em>"What if the story you have been telling about your past is the very thing keeping you stuck right now?"</em> A cold person sees this, gets curious, and clicks. <span class="tp">Scale: Unlimited · Cost: Near Zero</span></p>
+    </div>
+  </div>
+  <div class="FN-step">
+    <div class="FN-left"><div class="FN-dot"></div><div class="FN-line"></div></div>
+    <div class="FN-body">
+      <span class="FN-tag">Step 02 — Trust Building</span>
+      <div class="FN-title">5–20 Minute YouTube and Podcast Content</div>
+      <p class="FN-desc"><strong>"What Is a Racket?" "How to Complete Your Past." "Why Your Already-Always-Listening Is Running Your Life."</strong> Werner's distinctions in accessible, modern language. Cold audiences become warm. Zero human involvement required. <span class="tp">Platform: YouTube + Spotify</span></p>
+    </div>
+  </div>
+  <div class="FN-step">
+    <div class="FN-left"><div class="FN-dot"></div><div class="FN-line"></div></div>
+    <div class="FN-body">
+      <span class="FN-tag">Step 03 — Lead Capture</span>
+      <div class="FN-title">Free Life Assessment Quiz + Email Registration</div>
+      <p class="FN-desc">The Life Assessment Quiz — built on 7 Werner-based life areas — captures the email address. <strong>An automated 14-day, 7-touchpoint nurture sequence begins immediately.</strong> Personalized by the specific life area the prospect identified as their priority — precisely Tony Robbins' segmentation model, applied to Landmark. <span class="tp">Automated 24/7</span></p>
+    </div>
+  </div>
+  <div class="FN-step">
+    <div class="FN-left"><div class="FN-dot"></div><div class="FN-line"></div></div>
+    <div class="FN-body">
+      <span class="FN-tag">Step 04 — Automated Introduction Event</span>
+      <div class="FN-title">VSL 45 Minutes + Live Leader Q&amp;A 30 Minutes</div>
+      <p class="FN-desc"><strong>The model that changes everything:</strong> A pre-recorded 45-minute VSL — transformation stories, what the Forum is, and what becomes possible. The final 30 minutes: one Forum Leader joins live exclusively for Q&amp;A. <strong>Result: 1 leader equals 10,000+ simultaneous Introduction Events globally. 24/7. Any language.</strong> Today: 1 leader reaches approximately 1,200 people per year. After: unlimited. <span class="tp">Path to 1M+/year</span></p>
+    </div>
+  </div>
+  <div class="FN-step">
+    <div class="FN-left"><div class="FN-dot"></div><div class="FN-line"></div></div>
+    <div class="FN-body">
+      <span class="FN-tag">Step 05 — Fully Automated Registration</span>
+      <div class="FN-title">Payment → CRM → Introducer Credit → Welcome — All Automatic</div>
+      <p class="FN-desc">The person registers online. In the same second: <strong>payment confirmed → receipt sent → CRM entry created → introducer automatically credited → welcome sequence triggered → pre-Forum preparation content delivered.</strong> Zero human involvement in the money flow. Value leakage is structurally impossible. Available 24/7, worldwide. <span class="tp">Always On</span></p>
+    </div>
+  </div>
+  <div class="FN-step">
+    <div class="FN-left"><div class="FN-dot"></div></div>
+    <div class="FN-body">
+      <span class="FN-tag">Step 06 — Community Entry</span>
+      <div class="FN-title">Forum Complete → Alumni Many-to-Many Community</div>
+      <p class="FN-desc">The Forum completes. The graduate is automatically invited into the alumni community. <strong>They are now part of the many-to-many ecosystem.</strong> Their story becomes a living node in the network. They naturally bring others — not from obligation, but because the transformation was genuine. <strong>The community becomes the permanent, self-sustaining growth engine.</strong></p>
+    </div>
+  </div>
+
+  <div class="IB">
+    <span class="IB-tag">The 1 Million Per Year Math — Verified Numbers</span>
+    <p>If just <strong>0.01% of the world's 6.2 billion people aged 12 and above sees Landmark content</strong>, that is 620,000 people entering the funnel. At a 15% Forum conversion rate, that equals <strong>93,000 new participants from a single campaign.</strong> Scaled across languages and multiple campaigns — <strong>1 million per year is a conservative target, not an ambitious one.</strong></p>
+  </div>
+</div>
+
+<!-- ══════════ S7 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 07 · AI and Automation — What Becomes Permanently Possible</span></div>
+  <h2 class="sh">What AI and<br>Automation<br><em>Resolves<br>Permanently</em></h2>
+  <p class="s-lead">Werner Erhard: <em>"Create a new context — where the same effort produces extraordinary results."</em> Through AI and automation, what was previously limited by human energy and individual capacity becomes structurally unlimited. These are not applications. These are permanent resolutions.</p>
+
+  <div class="ai-poss">
+    <div class="ai-poss-hd">
+      <h3>AI and Automation — What Becomes Permanently Possible</h3>
+      <p>Point-by-point · Not applications — permanent structural possibilities</p>
+    </div>
+    <div class="ai-poss-body">
+
+      <div class="ai-cat">
+        <span class="ai-cat-tag">Operations and Financial Integrity</span>
+        <div class="ai-points">
+          <div class="ai-pt">
+            <span class="ai-pt-num">01</span>
+            <p class="ai-pt-text"><strong>Value leakage becomes structurally impossible — permanently and by design.</strong> Payment, receipt, CRM entry, and introducer credit all process in the same second, automatically. What was episodically possible through human involvement is eliminated at the system design level — not through trust, but through architecture.</p>
+          </div>
+          <div class="ai-pt">
+            <span class="ai-pt-num">02</span>
+            <p class="ai-pt-text"><strong>For the first time, the organization will have real-time visibility into its own community.</strong> Who is active, who is drifting, who is the top introducer, who has not been contacted in 90 days — all visible on a live dashboard. This is currently impossible to know manually at scale.</p>
+          </div>
+          <div class="ai-pt">
+            <span class="ai-pt-num">03</span>
+            <p class="ai-pt-text"><strong>Decades of introducer data locked in registration files becomes a living, actionable network.</strong> Top introducers are automatically identified and recognized. Rewards and acknowledgment are automatically triggered. A dormant organizational gold mine is activated.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-cat">
+        <span class="ai-cat-tag">Scale and Global Reach</span>
+        <div class="ai-points">
+          <div class="ai-pt">
+            <span class="ai-pt-num">04</span>
+            <p class="ai-pt-text"><strong>A Forum Leader's actual voice and face convert automatically into 10 or more languages via AI.</strong> The same leader who currently delivers in English in India simultaneously delivers in Hindi, Arabic, Spanish, and Mandarin. Werner's "world that works for everyone" becomes technically and literally achievable — without hiring or training a single new leader.</p>
+          </div>
+          <div class="ai-pt">
+            <span class="ai-pt-num">05</span>
+            <p class="ai-pt-text"><strong>One leader's 30-minute Q&amp;A session equals 10,000+ simultaneous Introduction Events globally.</strong> Available 24 hours a day, 7 days a week, in every timezone, in any language. Human energy is no longer the bottleneck for scale. The only limit becomes how many people the content reaches.</p>
+          </div>
+          <div class="ai-pt">
+            <span class="ai-pt-num">06</span>
+            <p class="ai-pt-text"><strong>Automated 30-, 60-, and 90-day re-engagement begins with all 3 million+ alumni — with zero human effort required.</strong> This currently does not happen at all. After implementation, every dormant graduate receives a personalized re-engagement sequence at the precise moment most likely to reconnect them to the community.</p>
+          </div>
+          <div class="ai-pt">
+            <span class="ai-pt-num">07</span>
+            <p class="ai-pt-text"><strong>The entire cold-to-warm journey becomes fully automated.</strong> Seven Werner-based life areas drive personalized nurture sequences — precisely Tony Robbins' segmentation model. A 14-day journey, 7 touchpoints, zero human energy per person. Thousands of prospects move from cold to ready simultaneously.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-cat">
+        <span class="ai-cat-tag">Community and Alumni Revenue</span>
+        <div class="ai-points">
+          <div class="ai-pt">
+            <span class="ai-pt-num">08</span>
+            <p class="ai-pt-text"><strong>For the first time, alumni will be connected to the organization — not just to a single leader.</strong> If one leader transitions, the community survives intact. Registrations are generated by community energy rather than individual effort. Many-to-many growth becomes self-sustaining and independent of any single human node.</p>
+          </div>
+          <div class="ai-pt">
+            <span class="ai-pt-num">09</span>
+            <p class="ai-pt-text"><strong>Alumni membership creates Landmark's first-ever recurring revenue stream.</strong> ₹5,000 per month × just 1% of 3 million graduates = <strong>₹150 crore (~$18 million) per year</strong> from existing graduates alone. Not one additional Forum session is required to generate this revenue stream.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-cat">
+        <span class="ai-cat-tag">Leadership Development and Delivery Quality</span>
+        <div class="ai-points">
+          <div class="ai-pt">
+            <span class="ai-pt-num">10</span>
+            <p class="ai-pt-text"><strong>A 24/7 AI coach becomes available for every leader, contributor, and participant worldwide</strong> — trained on Werner's distinctions. Registration queries, pre-Forum preparation, distinction explanations, and support are handled automatically. Leaders no longer spend time on these functions. Their full energy goes exclusively to transformation delivery.</p>
+          </div>
+          <div class="ai-pt">
+            <span class="ai-pt-num">11</span>
+            <p class="ai-pt-text"><strong>The leader training pipeline compresses from 7–15 years to 2–3 years.</strong> Continuous AI coaching, real-time structured feedback, and a systematic Leadership Academy — all automated and scalable. The result: three times more Forum Leaders produced within the same timeframe, from the same pool of contributors.</p>
+          </div>
+          <div class="ai-pt">
+            <span class="ai-pt-num">12</span>
+            <p class="ai-pt-text"><strong>Technology fragmentation is eliminated permanently.</strong> One login gives access to everything. The app functions correctly. Zoom links no longer land in spam folders. One seamless, consistent experience exists for every participant, every leader, and every staff member — worldwide.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ S8 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 08 · Language — The Verified Reality</span></div>
+  <h2 class="sh">Werner's<br><em>"Everyone"</em> Is Not<br>Yet Actually<br>Everyone</h2>
+  <p class="s-lead">Landmark officially claims programs in "20+ languages across 124 countries." The research-verified reality is meaningfully different — and this gap is precisely the opportunity that AI translation now resolves.</p>
+
+  <div class="L2">
+    <div class="LC claim">
+      <span class="LC-tag">Official Claim — "20+ Languages"</span>
+      <h3>What Is Stated</h3>
+      <div class="LI"><span class="LI-r">!</span>Committed, full-program delivery actually exists in approximately 8–10 languages</div>
+      <div class="LI"><span class="LI-r">!</span>India's dedicated website is entirely in English — no Hindi URL, no Hindi content</div>
+      <div class="LI"><span class="LI-r">!</span>India: English is the primary delivery language. Leaders mix in Hindi at their own discretion — not systematic</div>
+      <div class="LI"><span class="LI-r">!</span>Hindi cold-market digital outreach: zero. 1.4 billion speakers are unreachable in their own language</div>
+      <div class="LI"><span class="LI-r">!</span>Arabic, Indonesian, Bengali — combined 1.5 billion speakers — zero systematic Landmark presence</div>
+    </div>
+    <div class="LC real">
+      <span class="LC-tag">Committed Full Programs — Research Verified</span>
+      <h3>What Actually Exists</h3>
+      <div class="LI"><span class="LI-g">✓</span>English — Primary language, delivered worldwide</div>
+      <div class="LI"><span class="LI-g">✓</span>French — Dedicated .fr website and programs</div>
+      <div class="LI"><span class="LI-g">✓</span>German — Dedicated .de website and programs</div>
+      <div class="LI"><span class="LI-g">✓</span>Japanese — Dedicated .co.jp website and programs</div>
+      <div class="LI"><span class="LI-g">✓</span>Spanish — .com.mx and elforolandmark.com</div>
+      <div class="LI"><span class="LI-g">✓</span>Korean, Chinese, Portuguese — dedicated country websites</div>
+      <div class="LI"><span class="LI-g">✓</span>Thai and Hebrew — historically confirmed via press releases</div>
+    </div>
+  </div>
+
+  <div class="PB">
+    <span class="PB-tag">What AI Translation Makes Possible</span>
+    <p class="PB-t">"A Forum Leader who cannot speak Hindi — <strong>AI converts their actual voice into Hindi and synchronizes their lip movements in real time.</strong> The person watching believes that leader is speaking Hindi natively. <strong>1.4 billion Hindi speakers become reachable — without training or certifying a single new Hindi-speaking Forum Leader.</strong> Werner's 'world that works for everyone' becomes technically and literally possible."</p>
+  </div>
+</div>
+
+<!-- ══════════ S9 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 09 · Leader Economics</span></div>
+  <h2 class="sh">The Leader's<br>Reality —<br><em>Before and<br>After the System</em></h2>
+  <p class="s-lead">When the registration funnel is fully automated and programs return to pure transformation — the leader's entire economic and experiential reality shifts fundamentally.</p>
+
+  <div class="LBA">
+    <div class="LBA-col LBA-b">
+      <span class="LBA-tag">Currently — The Leader's Reality</span>
+      <div class="LBA-item"><span class="xr">✗</span>Delivery and registration conversations simultaneously — split attention, reduced presence</div>
+      <div class="LBA-item"><span class="xr">✗</span>Financial return: zero — a volunteer model operating in 2026</div>
+      <div class="LBA-item"><span class="xr">✗</span>Success measured exclusively by registration numbers — distorts all behavior</div>
+      <div class="LBA-item"><span class="xr">✗</span>Pipeline to Forum Leader: 7–15 years</div>
+      <div class="LBA-item"><span class="xr">✗</span>Burnout driven by split attention combined with zero financial return</div>
+      <div class="LBA-item"><span class="xr">✗</span>1 Introduction Evening reaches 30–50 people maximum</div>
+      <div class="LBA-item"><span class="xr">✗</span>Delivery in one language only</div>
+      <div class="LBA-item"><span class="xr">✗</span>Community depends entirely on the leader — if they leave, alumni drift away</div>
+    </div>
+    <div class="LBA-col LBA-a">
+      <span class="LBA-tag">After the System — The Leader's Possibility</span>
+      <div class="LBA-item"><span class="xg">✓</span>100% focused on delivery — complete presence produces the deepest transformation</div>
+      <div class="LBA-item"><span class="xg">✓</span>Paid delivery fee + corporate division revenue share + certification income</div>
+      <div class="LBA-item"><span class="xg">✓</span>Multi-dimensional success: NPS + quality + participant retention + registrations</div>
+      <div class="LBA-item"><span class="xg">✓</span>Pipeline to Forum Leader: 2–3 years via the Leadership Academy and AI coaching</div>
+      <div class="LBA-item"><span class="xg">✓</span>Financially sustainable contribution — the burnout cycle is broken</div>
+      <div class="LBA-item"><span class="xg">✓</span>1 Q&amp;A session equals 10,000 simultaneous Introduction Events worldwide</div>
+      <div class="LBA-item"><span class="xg">✓</span>Reach in 10+ languages via AI translation — same content, same leader</div>
+      <div class="LBA-item"><span class="xg">✓</span>Community connected to the organization — leader transitions do not break it</div>
+    </div>
+  </div>
+
+  <div class="DS">
+    <div class="DC"><span class="DC-n r">&lt;1%</span><span class="DC-l">Current contributor retention</span></div>
+    <div class="DC"><span class="DC-n g">15–25%</span><span class="DC-l">Projected with financial pathway</span></div>
+    <div class="DC"><span class="DC-n">5x</span><span class="DC-l">More active leaders, same pool</span></div>
+    <div class="DC"><span class="DC-n r">7–15yr</span><span class="DC-l">Current Forum Leader pipeline</span></div>
+    <div class="DC"><span class="DC-n g">2–3yr</span><span class="DC-l">Academy + AI coaching</span></div>
+    <div class="DC"><span class="DC-n">3x</span><span class="DC-l">More Forum Leaders in 5 years</span></div>
+  </div>
+</div>
+
+<!-- ══════════ S10 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 10 · Two Companies — One Complete System</span></div>
+  <h2 class="sh">Only <em>Two Companies</em><br>Are Needed to<br>Build the<br>Entire System</h2>
+  <p class="s-lead">One marketing company builds the funnel from cold world to Forum registration. One AI and automation company designs, builds, trains on, and continuously improves the entire internal system. Both share one critical principle: <em>they build the system and hand it over running — they do not manage it for the client.</em></p>
+
+  <div class="CO2">
+
+    <div class="CO">
+      <div class="CO-hd">
+        <h3>Company 1 — Marketing Partner</h3>
+        <div class="CO-hd-meta">
+          <span class="CO-role">Cold Traffic → Warm → Forum Registration · Complete Funnel Architecture</span>
+          <span class="CO-price">DigitalMarketer (Ryan Deiss) · $8K–$15K/month · 6–12 month engagement</span>
+        </div>
+      </div>
+      <div class="CO-body">
+        <p class="CO-desc">Ryan Deiss created the "Customer Value Journey" — an 8-step framework that takes a complete stranger to a loyal brand advocate. <strong>Tony Robbins' and Dean Graziosi's complete digital acquisition systems are built on DigitalMarketer's methodology.</strong> They do not simply provide strategy — they build the entire funnel, train Landmark's internal team to run it independently, and then depart. The system runs itself afterward.</p>
+        <span class="CO-del-tag">Specifically Delivered for Landmark</span>
+        <div class="CO-del-list">
+          <div class="CO-del-item"><span class="CO-del-dot">→</span>The Forum's complete cold-to-registration funnel — from lead magnet through to the automated VSL Introduction Event</div>
+          <div class="CO-del-item"><span class="CO-del-dot">→</span>Personalized 7-touchpoint nurture sequences across 7 Werner-based life areas — Tony Robbins' segmentation model applied to Landmark's IP</div>
+          <div class="CO-del-item"><span class="CO-del-dot">→</span>Landmark's internal team is trained to run the entire system independently — this is not an outsourced engagement</div>
+          <div class="CO-del-item"><span class="CO-del-dot">→</span>A proven cold-conversion methodology for high-ticket offers at the ₹50,000+ ($700+) price point — their established specialty</div>
+        </div>
+        <div class="CO-track">
+          <span class="CO-track-tag">Verified Track Record</span>
+          Dean Graziosi and Tony Robbins' "Own Your Future Challenge" — built using DigitalMarketer's framework: <strong>a 5-day virtual event that generated $50M+ in documented revenue.</strong> Multiple coaching clients have scaled from $10M to $100M+ in annual revenue within 18 months using the same cold funnel system. Engagement fee range verified against enterprise digital marketing retainer benchmarks for comparable scope. Website: digitalmarketer.com
+        </div>
+      </div>
+    </div>
+
+    <div class="CO">
+      <div class="CO-hd">
+        <h3>Company 2 — AI and Automation Transformation Partner</h3>
+        <div class="CO-hd-meta">
+          <span class="CO-role">Full System AI Design + Build + Live Training + Ongoing Gap-Finding and Improvement</span>
+          <span class="CO-price">Accenture AI Practice · $15K–$35K/month · 6-month to 1-year retainer</span>
+        </div>
+      </div>
+      <div class="CO-body">
+        <p class="CO-desc">Accenture — 786,000 employees serving 9,000+ enterprise clients in 120 countries — operates a dedicated AI and Automation division built specifically to redesign entire organizational systems. <strong>This is not about deploying applications. It is about embedding AI into operations, providing real-time live training to staff worldwide, continuously identifying gaps, and fixing them as the organization evolves.</strong> The retainer model spans 6–18 months — they remain until the system runs itself. Pricing verified: comprehensive AI consulting retainers for organizations at Landmark's scale range from $15,000 to $50,000 per month per 2025 industry research.</p>
+        <span class="CO-del-tag">Specifically Delivered for Landmark</span>
+        <div class="CO-del-list">
+          <div class="CO-del-item"><span class="CO-del-dot">→</span><strong>Full system audit and design:</strong> Every process within the organization — registration, introducer tracking, alumni re-engagement, leader training, payment processing, and community — is audited and redesigned for AI integration</div>
+          <div class="CO-del-item"><span class="CO-del-dot">→</span><strong>Live ongoing staff training:</strong> Landmark's 500 employees and 7,500 contributors worldwide are trained in real time. Accenture's LearnVantage platform delivers role-specific live-virtual and in-person training across multiple languages simultaneously</div>
+          <div class="CO-del-item"><span class="CO-del-dot">→</span><strong>Continuous gap-finding and improvement:</strong> After deployment, the team monitors, identifies new gaps, and improves the system continuously. Verified client feedback: "I would not even know when I am crossing different systems — the process simply completes itself"</div>
+          <div class="CO-del-item"><span class="CO-del-dot">→</span><strong>Technology fragmentation permanently resolved:</strong> App, website, dashboard, and Zoom links unify into one seamless experience. One login. Everything works. No missed links. No spam. For everyone, everywhere</div>
+          <div class="CO-del-item"><span class="CO-del-dot">→</span><strong>AI language translation fully integrated:</strong> Forum content delivers in 10+ languages automatically — the same leader, the same energy. No new leaders required for any language</div>
+        </div>
+        <div class="CO-track">
+          <span class="CO-track-tag">Verified Track Record</span>
+          Accenture's internal AI adoption: <strong>25,000 productivity hours returned to the business every month.</strong> Client outcomes: 40% reduction in support requests, 45% faster adoption of new processes. BBVA Bank (with Accenture): <strong>117% increase in new customers.</strong> Repsol (with Accenture and Microsoft): <strong>121 minutes of productivity gained per employee per week.</strong> Pricing confirmed: $15K–$50K/month for comprehensive AI consulting retainer at mid-market scale (Dan Cumberland Labs 2026, articsledge.com 2025). Website: accenture.com/ai
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="IB">
+    <span class="IB-tag">Two Companies — One Complete 10x System</span>
+    <p><strong>Company 1 (DigitalMarketer)</strong> brings the cold world to the Forum: funnel, content, and registration. <strong>Company 2 (Accenture AI)</strong> makes the entire internal system intelligent: operations, training, gap-finding, and ongoing support. Together, they build Landmark's complete 10x infrastructure. Both operate on the same model: <em>build the system, train the team, and hand it over running — management stays with Landmark.</em></p>
+  </div>
+</div>
+
+<!-- ══════════ S11 ══════════ -->
+<div class="S">
+  <div class="s-lbl"><span>Section 11 · The 5-Year Declared Future</span></div>
+  <h2 class="sh">From 3 Million<br>to <em>30 Million</em> —<br>Year by Year</h2>
+  <p class="s-lead">Werner Erhard: Transformation starts with a declared future. This is not a plan — it is a declared possibility. The future that has already been created by the act of declaration itself.</p>
+
+  <div class="YM">
+    <div class="YR Y1">
+      <div class="YR-num"><div class="YR-txt">Year<br>1</div></div>
+      <div class="YR-body">
+        <div class="YR-top">
+          <div class="YR-title">Foundation — System Build and Programs Become Pure</div>
+          <div><div class="YR-rev">~$90M<span class="YR-sub">~₹750 crore · +7% from base</span></div></div>
+        </div>
+        <div class="YR-tags">
+          <span class="YR-tag">Accenture AI audit and system design begins</span>
+          <span class="YR-tag">Registration conversations separated from programs</span>
+          <span class="YR-tag">Introducer data migrated and activated</span>
+          <span class="YR-tag">VSL Introduction Event recorded</span>
+          <span class="YR-tag">Alumni community launched</span>
+          <span class="YR-tag">Technology fragmentation resolved</span>
+          <span class="YR-tag">Live staff training begins worldwide</span>
+          <span class="YR-tag">DigitalMarketer funnel engagement starts</span>
+        </div>
+        <p class="YR-open"><strong>What opens up:</strong> Programs become pure transformation. Leaders achieve complete presence. Value leakage is structurally impossible. Top introducers are identified for the first time. The re-engagement machine activates for the dormant 3 million+. First cold traffic experiments go live.</p>
+      </div>
+    </div>
+
+    <div class="YR Y2">
+      <div class="YR-num"><div class="YR-txt">Year<br>2</div></div>
+      <div class="YR-body">
+        <div class="YR-top">
+          <div class="YR-title">Cold Traffic Live — First New Revenue Streams Begin</div>
+          <div><div class="YR-rev">~$130M<span class="YR-sub">~₹1,085 crore · +55% from base</span></div></div>
+        </div>
+        <div class="YR-tags">
+          <span class="YR-tag">Cold funnel live globally</span>
+          <span class="YR-tag">Alumni membership ₹5,000/month ($60)</span>
+          <span class="YR-tag">Corporate B2B India and Asia launched</span>
+          <span class="YR-tag">AI language translation — 5 languages active</span>
+          <span class="YR-tag">Transformation stories library online</span>
+          <span class="YR-tag">Leader financial pathway begins</span>
+          <span class="YR-tag">Leadership Academy Year 1 cohort</span>
+        </div>
+        <p class="YR-open"><strong>What opens up:</strong> Cold registrations begin. Alumni recurring revenue: ₹40–120 crore ($5–15M). Corporate India: ₹80–165 crore ($10–20M). Leaders are financially stable for the first time — retention increases dramatically. Introduction Event scale is 100 times greater than today.</p>
+      </div>
+    </div>
+
+    <div class="YR Y3">
+      <div class="YR-num"><div class="YR-txt">Year<br>3</div></div>
+      <div class="YR-body">
+        <div class="YR-top">
+          <div class="YR-title">Self-Sustaining — Many-to-Many Compounds</div>
+          <div><div class="YR-rev">~$200M<span class="YR-sub">~₹1,670 crore · +138% from base</span></div></div>
+        </div>
+        <div class="YR-tags">
+          <span class="YR-tag">Alumni community: 100,000+ active members</span>
+          <span class="YR-tag">Digital products live globally</span>
+          <span class="YR-tag">Corporate B2B: ₹400 crore ($50M)</span>
+          <span class="YR-tag">10 languages delivering full programs</span>
+          <span class="YR-tag">Leadership Academy Year 2 cohort</span>
+          <span class="YR-tag">India market scaling independently</span>
+          <span class="YR-tag">Forum Leaders pipeline at 3x capacity</span>
+        </div>
+        <p class="YR-open"><strong>What opens up:</strong> The many-to-many community becomes self-sustaining — generating registrations organically without individual pressure. 500,000+ participants per year is approaching. India operates as a 5x standalone market. The leader pipeline is accelerating.</p>
+      </div>
+    </div>
+
+    <div class="YR Y4">
+      <div class="YR-num"><div class="YR-txt">Year<br>4</div></div>
+      <div class="YR-body">
+        <div class="YR-top">
+          <div class="YR-title">The Ecosystem Compounds — The Narrative Permanently Shifts</div>
+          <div><div class="YR-rev">~$380M<span class="YR-sub">~₹3,170 crore · +352% from base</span></div></div>
+        </div>
+        <div class="YR-tags">
+          <span class="YR-tag">Alumni recurring: ₹800+ crore ($100M+)</span>
+          <span class="YR-tag">"Cult" perception permanently addressed</span>
+          <span class="YR-tag">Forum Leaders at 5x current pipeline</span>
+          <span class="YR-tag">Asia Pacific expansion active</span>
+          <span class="YR-tag">Leader paid delivery fully operational</span>
+          <span class="YR-tag">1 million participants per year in sight</span>
+        </div>
+        <p class="YR-open"><strong>What opens up:</strong> Landmark is globally discoverable in every major language. The leadership body is financially rewarded and growing. The many-to-many community generates registrations at massive scale entirely organically. The 1 million per year milestone is now within reach.</p>
+      </div>
+    </div>
+
+    <div class="YR Y5">
+      <div class="YR-num"><div class="YR-txt">Year<br>5</div></div>
+      <div class="YR-body">
+        <div class="YR-top">
+          <div class="YR-title">10x — Werner's "Everyone" — Actually Realized</div>
+          <div><div class="YR-rev">~$840M<span class="YR-sub">~₹7,000 crore · 10x from base</span></div></div>
+        </div>
+        <div class="YR-tags">
+          <span class="YR-tag">Alumni recurring: ₹2,500–5,000 crore ($300–600M)</span>
+          <span class="YR-tag">Corporate B2B: ₹3,300–5,000 crore ($400–600M)</span>
+          <span class="YR-tag">Digital products: ₹1,650–3,300 crore ($200–400M)</span>
+          <span class="YR-tag">India and Asia: ₹3,300–5,000 crore ($400–600M)</span>
+          <span class="YR-tag">Core programs 3x: ₹5,000–6,600 crore ($600–800M)</span>
+          <span class="YR-tag">30M+ lives touched (vs. 3M today)</span>
+        </div>
+        <p class="YR-open"><strong>10x equals approximately $840M (approximately ₹7,000 crore) from the current approximately $84M (approximately ₹700 crore).</strong> Five simultaneously compounding revenue streams. Werner took Landmark from 35 people to 3 million+ in 33 years. <strong>This infrastructure takes it from 3 million to 30 million in 5 years.</strong> "A World That Works for Everyone" — literally realized.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="IB">
+    <span class="IB-tag">Why 10x in 5 Years Is Conservative — Not Ambitious</span>
+    <p><strong>Five simultaneously compounding revenue streams × AI reducing cost per participant × language expansion multiplying addressable market × community generating organic registrations × 3 million+ dormant alumni being reactivated.</strong> Once the infrastructure is built, growth becomes structural — not effort-based. <strong>10x in 5 years is simply what happens when you activate what already exists.</strong></p>
+  </div>
+</div>
+
+</div><!-- /pg -->
+
+<!-- ══════════ CLOSING ══════════ -->
+<div class="closing">
+  <div class="pg">
+    <span class="cl-tag">Closing Declaration · Werner Erhard + Russell Brunson Framework</span>
+    <h2 class="cl-h">"A World That Works<br>for Everyone" —<br><em>Is Now Actually Possible</em></h2>
+    <p class="cl-p">More than 50 years. 3 million+ lives touched. Every tool already exists. Every company has done this for someone else before. Every gap has a clear solution. <strong>Only one new context is needed — one that is waiting to be created by declaration.</strong></p>
+    <p class="cl-w">"Possibility is not something you find. It is something you declare." — Werner Erhard</p>
+    <div class="sources">
+      Verified Sources: Landmark Worldwide official websites (landmarkworldwide.com, .co.in, .de, .fr, .co.jp, .com.br, .hk, .kr, elforolandmark.com — all visited and verified March 2026) · Company Overview page — 193,000 annual participants (verified) · Inc. Magazine, February 6, 2026 — Cathy Elliott, PhD: "The Next Frontier of Global Growth" — 20+ languages claim, India/Europe/North America operations · Landmark press release, July 31, 2024 (Yahoo Finance): Chapter 7 bankruptcy subsidiary, 27 North American locations pre-COVID, 6 remaining leases exited · Texas Southern Bankruptcy Court, Case #24-20211 (PacerMonitor verified) · Wikipedia — Landmark Worldwide: $100M+ revenue 2018, ~$84M post-COVID, 500 employees, 7,500 volunteers · JustAnswer: App login error "Issuer(iss) claim mismatch in ID token" documented publicly · Landmark Online Programs FAQ: Zoom links landing in spam documented · India participant reviews (ajithprasad.com, apdaga.com, medium.com): English delivery confirmed, Hindi informal mixing confirmed, registration pressure confirmed independently · South Korea press release: 8 committed languages listed · Tony Robbins: TheStreet, March 2026 — $1B net worth confirmed · "Own Your Future Challenge" — $50M+ revenue documented across multiple sources · Accenture WalkMe case study: 25,000 productivity hours returned per month · Accenture BBVA: 117% increase in new customers · Accenture Repsol: 121 minutes per week productivity gain per employee · AI consulting pricing: Dan Cumberland Labs 2026 ($15K–$50K/month comprehensive retainer verified); articsledge.com 2025 ($5K–$50K+/month) · DigitalMarketer enterprise engagement fees: feedbird.com 2026 ($8K–$25K+/month enterprise retainer verified) · Russell Brunson: DotCom Secrets, Expert Secrets, Traffic Secrets · Field observations: 12+ years of Landmark participation — Umang Bhai
+    </div>
+  </div>
+</div>
+
+<div class="pg">
+  <footer>
+    <span>Landmark Worldwide — 10x Possibility Document · 2026</span>
+    <span>Werner Erhard + Russell Brunson Framework · All Data Research-Verified · A Participant's Perspective</span>
+  </footer>
+</div>
+
+</body>
+</html>
